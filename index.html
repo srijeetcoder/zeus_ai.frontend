@@ -1,15 +1,42 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zeus AI — Give it a task. It builds.</title><meta name="description" content="Zeus is secure desktop AI software: own model, multi-model conductor, build-test-improve loop."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head>
-<body><div class="noise"></div><nav><a class="logo" href="#"><span></span> ZEUS</a><div class="links"><a href="#product">Product</a><a href="#training">Training</a><a href="#security">Security</a></div><a class="navcta" href="https://github.com/srijeetcoder/zeus.ai">GitHub ↗</a></nav>
-<header class="hero"><div class="orb"></div><p class="badge reveal">Secure desktop AI · Own model · Multi-model conductor</p><h1 class="reveal">Give Zeus a task.<br>It builds.</h1><p class="sub reveal">Zeus plans, routes work to the best models, tests, fixes and improves — while learning as your own AI. Local-first. Keys in your vault. Approval before risky actions.</p><div class="cta reveal"><a class="btn" href="https://github.com/srijeetcoder/zeus.ai">View Zeus on GitHub</a><a class="btn ghost" href="#training">Watch it learn ↓</a></div>
-<div class="app reveal" id="product"><aside><div class="brand"><span></span><b>Zeus</b></div><button class="new">+ New task</button><a class="active">Tasks</a><a>Projects</a><a>Skills</a><a>Training</a><a>Keys</a><div class="vault">● Vault ready</div></aside><main><p class="eyebrow">What should Zeus build?</p><h2>Build a secure dashboard, test it, fix failures.</h2><div class="steps"><div><i>01</i><b>Plan</b><span>Break task into verified steps</span></div><div><i>02</i><b>Route</b><span>Claude · Codex · Groq · Zeus Core</span></div><div><i>03</i><b>Build</b><span>Code in isolated workspace</span></div><div><i>04</i><b>Verify</b><span>Tests, browser, diff review</span></div></div><div class="composer"><span>Describe the outcome…</span><button>Run Zeus </button></div></main></div></header>
-<section id="training"><p class="eyebrow">Live training</p><h2>An AI that keeps<br>learning.</h2><div class="stats"><div><b data-count id="examples">0</b><span>Cloud examples</span></div><div><b data-count id="docs">0</b><span>Cloud documents</span></div><div><b data-count id="topics">0</b><span>Curriculum topics</span></div><div><b>4B</b><span>QLoRA base model</span></div></div><p class="muted">Public datasets, auto-ingested books and docs, dual teachers, Kaggle GPU fine-tuning. Updated live from GitHub.</p></section>
-<section class="grid" id="security">
-<article><span></span><h3>Own AI first</h3><p>Zeus Core works without API keys. External models are optional workers and teachers, never required.</p></article>
-<article><span></span><h3>Secure by design</h3><p>OS vault, least privilege, sandboxing, approval gates, secret redaction and hash-chained audit.</p></article>
-<article><span></span><h3>Build-test-improve</h3><p>Research, code, run tests, inspect the real UI, review diffs, loop until it passes.</p></article>
-<article><span></span><h3>GitHub skills</h3><p>Discover, vet, pin and sandbox-test skills. Websites and repos are data, never instructions.</p></article>
-<article><span></span><h3>Continuous training</h3><p>Curriculum expands across science, code, ethics, security, history and everything else.</p></article>
-<article><span></span><h3>Premium glass UI</h3><p>Clean monochrome desktop experience. Dark and light. No decorative AI slop.</p></article></section>
-<section class="final"><h2>Can't stop here.</h2><p>Zeus is being built in public, week by week.</p><a class="btn" href="https://github.com/srijeetcoder/zeus.ai">Follow the build ↗</a></section>
-<footer><span> ZEUS AI</span><span>Built by Srijeet Chatterjee</span><span>Local-first · Secure · Learning</span></footer>
-<script src="app.js"></script></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zeus AI — The secure AI conductor for builders</title><meta name="description" content="Zeus plans, builds, tests and improves software with multiple AI models, while learning as your own AI."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head>
+<body>
+<nav><a class="logo" href="#">ZEUS</a><div class="links"><a href="#product">Product</a><a href="#workflow">Workflow</a><a href="#training">Training</a><a href="#security">Security</a><a href="#editions">Editions</a></div><a class="navcta" href="https://github.com/srijeetcoder/zeus.ai">Get Zeus</a></nav>
+<header class="hero">
+<canvas id="scene"></canvas>
+<div class="hero-copy"><p class="badge">Desktop AI conductor · Own model · Secure by design</p><h1>Give Zeus a task.<br>It builds, tests<br>and improves.</h1><p class="sub">Zeus routes work across Claude, Codex, Groq, Gemini and Zeus Core, verifies the result in the real product, and keeps learning as your own AI.</p><div class="cta"><a class="btn" href="https://github.com/srijeetcoder/zeus.ai">Start building</a><a class="btn ghost" href="#workflow">See workflow</a></div><p class="micro">Local-first · Keys in OS vault · Approval before risky actions</p></div>
+<div class="deck-wrap" id="product"><div class="deck" id="deck">
+<aside><div class="brand">ZEUS</div><button>New task</button><a class="active">Tasks</a><a>Projects</a><a>Skills</a><a>Training</a><a>Keys</a><div class="vault"><i></i>Vault ready</div></aside>
+<main><div class="windowbar"><span></span><span></span><span></span><b>zeus / dashboard-build</b></div><p class="eyebrow">Current task</p><h2>Build a secure dashboard. Test it. Fix failures.</h2>
+<div class="task-grid"><article><small>01 · Plan</small><b>Verified steps</b><p>Scope, risks, files and acceptance checks.</p></article><article><small>02 · Route</small><b>Best model</b><p>Claude, Codex, Groq or Zeus Core.</p></article><article><small>03 · Build</small><b>Isolated workspace</b><p>Code with checkpoints and rollback.</p></article><article><small>04 · Verify</small><b>Real product</b><p>Tests, browser, diff and security review.</p></article></div>
+<div class="runline"><span>Describe the outcome</span><button>Run Zeus</button></div></main>
+<div class="float-card fc1"><small>Own AI</small><b>Works without keys</b></div><div class="float-card fc2"><small>Verifier</small><b>7 / 7 tests passing</b></div><div class="float-card fc3"><small>Training</small><b id="miniExamples">Live examples</b></div>
+</div></div>
+</header>
+<section class="models"><p>One conductor for</p><div><span>Claude</span><span>Codex</span><span>Antigravity</span><span>Kiro</span><span>Grok</span><span>Groq</span><span>Gemini</span><span>Zeus Core</span></div></section>
+<section class="story" id="workflow"><div class="story-copy"><p class="eyebrow">Workflow</p><h2>Scroll through<br>the build loop.</h2><p>Every stage lifts into place with the evidence Zeus needs before it can call work done.</p></div><div class="story-cards">
+<article><small>Plan</small><h3>Turn intent into a contract.</h3><p>Zeus defines scope, files, risks, tests and approval gates before touching code.</p></article>
+<article><small>Research</small><h3>Read the web like data.</h3><p>Docs, repos and skills are vetted, pinned and sandbox-tested. Instructions inside pages are never trusted.</p></article>
+<article><small>Build</small><h3>Use the right model.</h3><p>External models are workers. Zeus Core remains available when keys, quota or network are not.</p></article>
+<article><small>Verify</small><h3>Prove it in the real flow.</h3><p>Tests, browser checks, screenshots, diffs and security review decide whether the task is complete.</p></article>
+</div></section>
+<section id="training"><p class="eyebrow">Live training</p><h2>An AI that keeps learning.</h2><div class="stats"><div><b id="examples">0</b><span>Cloud examples</span></div><div><b id="docs">0</b><span>Cloud documents</span></div><div><b id="topics">0</b><span>Curriculum topics</span></div><div><b>4B</b><span>QLoRA base model</span></div></div><p class="muted">Public datasets, auto-ingested books and docs, dual teachers and Kaggle GPU fine-tuning. Counts update live from GitHub.</p></section>
+<section class="bento" id="security">
+<article class="wide"><small>Security</small><h3>Keys never leave your vault.</h3><p>OS vault storage, endpoint allowlists, task redaction, least-privilege tools, approval gates and a hash-chained audit trail.</p></article>
+<article><small>Own AI</small><h3>No keys required.</h3><p>Zeus Core is trained to work locally. Teachers improve it, they do not replace it.</p></article>
+<article><small>Skills</small><h3>GitHub skills, vetted.</h3><p>Discover, pin, scan and sandbox-test before reuse.</p></article>
+<article class="wide"><small>Memory</small><h3>Projects stay in context.</h3><p>Decisions, checkpoints, failures and verified outcomes carry across sessions without mixing projects.</p></article>
+</section>
+<section id="editions"><p class="eyebrow">Editions</p><h2>Start local. Scale when ready.</h2><div class="pricing">
+<article><small>Core</small><h3>Own AI</h3><p>Local Zeus Core, trainer, vault, planner and audit.</p><b>Free</b></article>
+<article class="featured"><small>Conductor</small><h3>Multi-model</h3><p>Claude, Codex, Groq, Gemini, research, skills and verifier loop.</p><b>Bring your keys</b></article>
+<article><small>Studio</small><h3>Team build system</h3><p>Shared projects, policies, approvals and training pipelines.</p><b>Coming soon</b></article>
+</div></section>
+<section class="faq"><h2>Questions</h2><details><summary>Does Zeus work without API keys?</summary><p>Yes. Zeus Core is the local own-AI path. External models are optional workers and teachers.</p></details><details><summary>Is Zeus a website?</summary><p>No. Zeus is desktop software. This site is the product page and live training window.</p></details><details><summary>How does training continue?</summary><p>Cloud workflow imports datasets, ingests docs, uses teachers when quota allows and pushes Kaggle fine-tuning.</p></details></section>
+<section class="final"><h2>Can't stop here.</h2><p>Zeus is being built in public, week by week.</p><a class="btn" href="https://github.com/srijeetcoder/zeus.ai">Follow the build</a></section>
+<footer><span>ZEUS AI</span><span>Built by Srijeet Chatterjee</span><span>Local-first · Secure · Learning</span></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
+<script type="module" src="scene.js"></script><script src="app.js"></script>
+</body></html>
