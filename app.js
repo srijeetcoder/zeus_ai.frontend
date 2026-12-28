@@ -6,3 +6,6 @@ refresh();setInterval(refresh,30000);
 
 const explode=document.querySelector('#explode'),layers=[...document.querySelectorAll('.layer')],explodeText=document.querySelector('#explodeText');
 addEventListener('scroll',()=>{const r=explode.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));layers.forEach((el,i)=>{const d=(i-2)*p*150;el.style.transform=`translate(-50%,calc(-50% + ${d}px)) rotateX(${p*18}deg) scale(${1-Math.abs(i-2)*p*.04})`});explodeText.textContent=p<.33?'One secure desktop AI. Five layers working as one.':p<.7?'Core, router, memory, verifier and vault separate.':'Every layer verified. Every action approved.'},{passive:true});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.18});
+document.querySelectorAll('.grid article,.stats div,.steps div').forEach(el=>io.observe(el));
