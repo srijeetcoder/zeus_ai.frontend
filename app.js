@@ -9,3 +9,6 @@ addEventListener('scroll',()=>{const r=explode.getBoundingClientRect(),p=Math.mi
 
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.18});
 document.querySelectorAll('.grid article,.stats div,.steps div').forEach(el=>io.observe(el));
+
+const hero=document.querySelector('.hero'),rise=[...document.querySelectorAll('.rise-features article')];
+addEventListener('scroll',()=>{const p=Math.min(1,Math.max(0,scrollY/(hero.offsetHeight-innerHeight)));rise.forEach((el,i)=>{const q=Math.min(1,Math.max(0,p*1.6-i*.14));el.style.opacity=q;el.style.transform=`translateY(${(1-q)*90}px) rotateX(${(1-q)*35}deg)`})},{passive:true});

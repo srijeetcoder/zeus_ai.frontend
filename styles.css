@@ -7,3 +7,6 @@
 .grid article,.stats div,.steps div{opacity:.25;transform:translateY(70px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .grid article.in,.stats div.in,.steps div.in{opacity:1;transform:translateY(0)}
 .grid article.in:hover{transform:translateY(-10px)}
+
+.hero{min-height:220vh}.app{position:sticky;top:110px;overflow:visible}.rise-features{position:absolute;inset:auto 4% -70px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;perspective:1000px}.rise-features article{border:1px solid #ffffff33;border-radius:20px;padding:22px;background:linear-gradient(145deg,#ffffff20,#ffffff08);backdrop-filter:blur(24px);box-shadow:0 30px 70px #000a;opacity:0;transform:translateY(90px) rotateX(35deg);transition:.2s linear}.rise-features b,.rise-features span{display:block}.rise-features span{color:#aaa;margin-top:6px;font-size:13px}
+@media(max-width:760px){.rise-features{grid-template-columns:1fr 1fr}}
